@@ -1,0 +1,77 @@
+# 掲載データの出典一覧（締切ナビ）
+
+2026年12月3日時点で確認した33件の一覧です（初公開時の27件＋2026年12月3日に追加した6件）。日付・対象・条件は各公式ページの記載にもとづきます。正式な申請前には、必ずリンク先の最新情報をご確認ください。
+
+| # | 締切・期限 | 内容 | カテゴリ | 区分 | 出典 | 公式URL |
+|---|---|---|---|---|---|---|
+| 1 | 2026年12月31日（木） | ふるさと納税（2026年分） | 税金・確定申告 | 公式確認済み | 総務省 ふるさと納税ポータル「ふるさと納税の流れ」 | https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/mechanism/procedure.html |
+| 2 | 2027年1月10日（日）必着 | ふるさと納税 ワンストップ特例の申請 | 税金・確定申告 | 公式確認済み | 神奈川県「ふるさと納税とは」（2026年12月2日更新） | https://www.pref.kanagawa.jp/docs/v6g/cnt/f5213/furusatonouezitoha.html |
+| 3 | 2026年12月31日まで（通常は12月の給与支払時） | 年末調整（2026年分） | 税金・確定申告 | 例年・目安 | 国税庁「令和8年分 年末調整のしかた」 | https://www.nta.go.jp/users/gensen/nencho/index/shikata.htm |
+| 4 | 2026年12月31日（木）まで | 消費税課税事業者選択届出書（2027年分） | 税金・確定申告 | 公式確認済み | 国税庁「D1-4 消費税課税事業者選択届出手続」 | https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/shohi/annai/1461_01.htm |
+| 5 | 2027年1月31日（日）→ 2月1日（月） | 償却資産の申告（2027年1月1日現在） | 税金・確定申告 | 公式確認済み | 東京都主税局「固定資産税（償却資産）」 | https://www.tax.metro.tokyo.lg.jp/kazei/work/shokyak_sis |
+| 6 | 2027年1月31日（日）→ 2月1日（月） | 個人住民税（普通徴収）第4期 | 税金・確定申告 | 公式確認済み | 新宿区「納付のご案内」（2026年9月24日更新） | https://www.city.shinjuku.lg.jp/hoken/file04_04_00001.html |
+| 7 | 2027年3月1日（月） | 固定資産税・都市計画税 第4期 | 税金・確定申告 | 公式確認済み | 東京都主税局「固定資産税・都市計画税（土地・家屋）」 | https://www.tax.metro.tokyo.lg.jp/shitsumon/real_estate/o |
+| 8 | 2027年3月15日（月） | 確定申告（令和8年分） | 税金・確定申告 | 公式確認済み | 国税庁「令和8年分 確定申告特集」 | https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/index.htm |
+| 9 | 2027年3月15日（月） | 青色申告承認申請書（令和9年分） | 税金・確定申告 | 公式確認済み | 国税庁「No.2070 青色申告制度」 | https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2070.htm |
+| 10 | 2027年3月31日（水） | 個人事業者の消費税確定申告（令和8年分） | 税金・確定申告 | 公式確認済み | 国税庁「令和8年分 確定申告特集」 | https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/index.htm |
+| 11 | 2027年5月31日（月） | 自動車税・軽自動車税（令和9年度） | 税金・確定申告 | 公式確認済み | 総務省「地方税制度｜自動車税・軽自動車税」 | https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/149767_13.html |
+| 12 | 2026年12月15日（火）17:00 | 小規模事業者持続化補助金 第20回（通常枠・創業型第4回） | 給付・補助金 | 公式確認済み | 中小機構「小規模事業者持続化補助金」（2026年12月1日更新） | https://seisansei.smrj.go.jp/subsidy_info/sustainability_subsidy.html |
+| 13 | 2026年12月24日（木）17:00 | 中小企業省力化投資補助金 一般型 第9回 | 給付・補助金 | 公式確認済み | 中小機構「中小企業省力化投資補助金」 | https://shoryokuka.smrj.go.jp/ |
+| 14 | 受講修了日の翌日から1か月以内 | 教育訓練給付金の支給申請 | 給付・補助金 | 発生時から | 厚生労働省「教育訓練給付金（手続の流れ）」 | https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/kyouiku_00014.html |
+| 15 | 出生・転入日の翌日から15日以内 | 児童手当の認定請求 | 給付・補助金 | 発生時から | こども家庭庁「児童手当制度のご案内」 | https://www.cfa.go.jp/policies/kokoseido/jidouteate/annai |
+| 16 | 2027年6月30日（水）ごろ（例年） | 児童手当の現況届（対象者のみ） | 給付・補助金 | 例年・目安 | こども家庭庁「児童手当Q&A」 | https://www.cfa.go.jp/policies/kokoseido/jidouteate/faq/ippan |
+| 17 | 2026年12月9日（水）15:00 | TOEIC L&R 公開テスト（2027年1月24日実施回） | 資格・検定 | 公式確認済み | IIBC「TOEIC L&R 年間テスト日程」 | https://www.iibc-global.org/toeic/test/lr/guide01/schedule.html |
+| 18 | 2027年1月28日（木）※1月31日受験の場合 | FP技能検定 2級・3級 CBT（2027年1月受験） | 資格・検定 | 公式確認済み | 日本FP協会「FP技能検定 試験日程」 | https://www.jafp.or.jp/exam/schedule/index.shtml |
+| 19 | 2027年1月中旬〜下旬（商工会議所ごと） | 日商簿記検定 第175回（2級・3級） | 資格・検定 | 例年・目安 | 日本商工会議所「2026年度試験日程カレンダー」 | https://www.kentei.ne.jp/calendar_2026 |
+| 20 | 2027年2月16日（火） | 応用情報技術者試験（令和8年度後期） | 資格・検定 | 公式確認済み | IPA「応用情報技術者試験、高度試験、情報処理安全確保支援士試験」 | https://www.ipa.go.jp/shiken/mousikomi/moushikomi.html |
+| 21 | 2027年1月中旬以降に申込開始予定（未確定） | ITパスポート・基本情報技術者（CBT）の再開 | 資格・検定 | 未発表 | IPA「2027年1月以降の実施予定について」（2026年11月5日） | https://www.ipa.go.jp/shiken/2026/cbt-202701-yotei.html |
+| 22 | 2027年7月ごろ（未発表・例年の目安） | 宅地建物取引士資格試験（2027年度） | 資格・検定 | 未発表 | 不動産適正取引推進機構「宅建試験」 | https://www.retio.or.jp/exam/ |
+| 23 | 2027年7月下旬〜8月下旬ごろ（未発表・例年の目安） | 行政書士試験（2027年度） | 資格・検定 | 未発表 | 行政書士試験研究センター「試験概要」 | https://www.gyosei-shiken.or.jp/doc/abstract/abstract.html |
+| 24 | 2027年6月30日（水）※令和8年度分の申請期間終了 | 国民年金保険料の免除・納付猶予（令和8年度分） | 暮らしの手続き | 公式確認済み | 日本年金機構「国民年金保険料の免除等の申請が可能な期間」 | https://www.nenkin.go.jp/service/kokunen/menjo/20150402-01.html |
+| 25 | 誕生日の前後1か月（有効期限前） | 運転免許証の更新 | 暮らしの手続き | 発生時から | 警察庁「日本在住で日本の運転免許証をお持ちの方」 | https://www.npa.go.jp/policies/application/license_renewal/japan.html |
+| 26 | 残存有効期間が1年未満になったら | パスポートの切替申請 | 暮らしの手続き | 発生時から | 外務省「パスポートに関する申請手続きに通常必要な書類」 | https://www.mofa.go.jp/mofaj/toko/passport/pass_5.html |
+| 27 | 有効期限の3か月前から | マイナンバーカード 電子証明書の更新 | 暮らしの手続き | 発生時から | デジタル庁「マイナンバーカードおよび電子証明書の有効期限・更新」 | https://www.digital.go.jp/policies/mynumber/expiration-date |
+
+## 2026年12月3日に追加した6件
+
+| # | 締切・期限 | 内容 | カテゴリ | 区分 | 出典 | 公式URL |
+|---|---|---|---|---|---|---|
+| 28 | 2026年12月28日（月）※東京23区 | 固定資産税・都市計画税 第3期（2026年度） | 税金・確定申告 | 公式確認済み | 東京都主税局「固定資産税・都市計画税（土地・家屋）」 | https://www.tax.metro.tokyo.lg.jp/shitsumon/real_estate/o |
+| 29 | 2026年12月25日（金）15:00 | 新事業進出・ものづくり商業サービス補助金 第2回 | 給付・補助金 | 公式確認済み | 中小機構「2026年度（R8年度）補助金スケジュール」（2026年12月1日更新） | https://seisansei.smrj.go.jp/subsidy_info/schedule.html |
+| 30 | 2027年1月7日（木）17:00 | デジタル化・AI導入補助金 第8次 | 給付・補助金 | 公式確認済み | 中小機構「2026年度（R8年度）補助金スケジュール」（2026年12月1日更新） | https://seisansei.smrj.go.jp/subsidy_info/schedule.html |
+| 31 | 2027年1月7日（木）15:00 | TOEIC L&R 公開テスト（2027年2月14日実施回） | 資格・検定 | 公式確認済み | IIBC「TOEIC L&R 年間テスト日程」 | https://www.iibc-global.org/toeic/test/lr/guide01/schedule.html |
+| 32 | 2027年1月31日（日）→ 2月1日（月） | 法定調書の提出（2026年分） | 税金・確定申告 | 公式確認済み | 国税庁「給与所得の源泉徴収票等の法定調書の作成と提出の手引」（令和8年分） | https://www.nta.go.jp/publication/pamph/hotei/tebikihtml/1-1.htm |
+| 33 | 2027年2月1日（月）※自治体ごと（例：世田谷区） | 保育所等の利用申込（2027年4月入所・2次募集） | 暮らしの手続き | 公式確認済み | 世田谷区「申込みから入園までの流れ」（2026年9月1日更新）ほか | https://www.city.setagaya.lg.jp/01044/1551.html |
+
+## 区分の意味
+
+- **公式確認済み**：公式ページに日付の記載があり、2026年12月2日〜3日に確認したもの。
+- **例年・目安**：2027年度分などが未発表で、公式の年間スケジュールや過年度の実績から推定したもの。確定日ではありません。
+- **発生時から**：特定の日付ではなく、出生・受講修了・誕生日などの出来事から起算するもの。
+- **未発表**：2026年12月3日時点で、次回の日程・申込期間が公式に発表されていないもの。
+
+## 確認時に見た主な公式ページ
+
+- 国税庁 確定申告特集（令和8年分）: https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/index.htm
+- 国税庁 No.2070 青色申告制度: https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2070.htm
+- 総務省 ふるさと納税ポータル: https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/
+- 中小機構 小規模事業者持続化補助金: https://seisansei.smrj.go.jp/subsidy_info/sustainability_subsidy.html
+- 中小機構 中小企業省力化投資補助金: https://shoryokuka.smrj.go.jp/
+- 厚生労働省 教育訓練給付金: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/kyouiku_00014.html
+- こども家庭庁 児童手当: https://www.cfa.go.jp/policies/kokoseido/jidouteate/annai
+- IIBC TOEIC L&R 年間テスト日程: https://www.iibc-global.org/toeic/test/lr/guide01/schedule.html
+- 日本FP協会 試験日程: https://www.jafp.or.jp/exam/schedule/index.shtml
+- 日本商工会議所 2026年度試験日程: https://www.kentei.ne.jp/calendar_2026
+- IPA 応用情報技術者試験ほか: https://www.ipa.go.jp/shiken/mousikomi/moushikomi.html
+- IPA CBT試験の2027年1月以降の実施予定: https://www.ipa.go.jp/shiken/2026/cbt-202701-yotei.html
+- 不動産適正取引推進機構 宅建試験: https://www.retio.or.jp/exam/
+- 行政書士試験研究センター 試験概要: https://www.gyosei-shiken.or.jp/doc/abstract/abstract.html
+- 日本年金機構 国民年金保険料の免除等: https://www.nenkin.go.jp/service/kokunen/menjo/20150402-01.html
+- 警察庁 運転免許証の更新: https://www.npa.go.jp/policies/application/license_renewal/japan.html
+- 外務省 パスポート申請手続: https://www.mofa.go.jp/mofaj/toko/passport/pass_5.html
+- デジタル庁 マイナンバーカード・電子証明書の有効期限: https://www.digital.go.jp/policies/mynumber/expiration-date
+- 中小機構 2026年度（R8年度）補助金スケジュール（2026年12月1日更新）: https://seisansei.smrj.go.jp/subsidy_info/schedule.html
+- 中小機構 新事業進出・ものづくり補助金のご案内: https://seisansei.smrj.go.jp/subsidy_guide/subsidy_info/business_manufacturing_subsidy.html
+- 国税庁 給与所得の源泉徴収票等の法定調書の作成と提出の手引（提出期限）: https://www.nta.go.jp/publication/pamph/hotei/tebikihtml/1-1.htm
+- 世田谷区 申込みから入園までの流れ: https://www.city.setagaya.lg.jp/01044/1551.html
+- 東京都主税局 固定資産税・都市計画税（土地・家屋）の納期: https://www.tax.metro.tokyo.lg.jp/shitsumon/real_estate/o
