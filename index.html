@@ -1368,7 +1368,7 @@ function tableRow(item){
   const cat = CATEGORIES[item.category];
   const label = item.label || (item.date ? `${fmtDate(item.date)}（${weekday(item.date)}）` : "—");
   return `<tr>
-    <td class="date">${escapeHtml(label)}${item.date ? `<small>${daysUntil(item.date) >= 0 ? "あと"+daysUntil(item.date)+"日" : "受付終了"}</small>` : ""}</td>
+    <td class="date">${escapeHtml(label)}${item.date ? `<small>${(() => { const d = daysUntil(item.date); return d < 0 ? "受付終了" : d === 0 ? "今日" : "あと"+d+"日"; })()}</small>` : ""}</td>
     <td>${escapeHtml(item.title)}</td>
     <td><span class="tcat" style="--cat-color:${cat.color};--cat-soft:${cat.soft}">${cat.label}</span></td>
     <td>${escapeHtml(item.target || "—")}</td>
